@@ -1,0 +1,13 @@
+version: '3.8'
+
+services:
+  salihcetinwebsite:
+    container_name: salihcetinwebsite
+    build:
+      context: .
+      dockerfile: Dockerfile
+    ports:
+      - "5556:3000"
+    restart: unless-stopped
+    environment:
+      - NODE_ENV=production
